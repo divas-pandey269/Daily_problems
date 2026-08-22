@@ -8,3 +8,10 @@ if __name__=="__main__":
     d=sol()
     n=int(input("Enter number of rows:"))
     d.pattern(n)
+# Enter number of rows: 5
+# ******
+# *****
+# ****
+# ***
+# **
+# *
